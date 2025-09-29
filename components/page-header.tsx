@@ -17,6 +17,7 @@ interface PageHeaderProps {
 const categories = {
   photo: ["Nature", "People", "Animals", "Food", "Travel", "Architecture", "Business", "Technology"],
   illustration: ["Vector", "Digital Art", "Icons", "Patterns", "Abstract", "Characters", "Logos", "Graphics"],
+  vector: ["Vector", "Digital Art", "Icons", "Patterns", "Abstract", "Characters", "Logos", "Graphics"],
   video: ["Nature", "Business", "Technology", "Abstract", "People", "Motion Graphics", "Timelapse", "Animation"],
 }
 
